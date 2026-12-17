@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005436-A9B9-DenseSubgraphsWithShortCyclesAndAdjacentFourCycles",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "71d6cdaadd647f8484f90981f232adcb4d05cbed7e84b36cb4dd971a0d32c198",
+      "source": {
+        "revision": "1943bd3a0823fb53046f74dc3bf447948c90c11b",
+        "path": "README.md",
+        "sha256": "1ea0d1c79565febd4f445336b76787b8710f4c2d3c42d3d0c99bf82413d88905",
+        "authors": [
+          "Richard Duke",
+          "Paul Erdős",
+          "Vojtěch Rödl"
+        ],
+        "locator": "Section 3, Further Problems, opening paragraph, printed p. 300, with Theorem 3 on p. 299 and the definition of cycle witnesses on pp. 295–296. The unrestricted density wording is Erdős Problems 584, first bullet.",
+        "prior_credit": "Duke and Erdős established a fixed-density result. Duke, Erdős, and Rödl obtained the internal bound with the fifth power of the density in their polynomial regime and asked whether the third power suffices. Eric Li’s Theorem 1.4 disproves the unrestricted internal target using bipartite hosts at fixed polynomial density scales.\n\n杜克与埃尔德什证明了固定密度的情形。杜克、埃尔德什与勒德尔在多项式密度范围内证明了密度五次方的内部边数下界，并问能否改进到三次方。Eric Li 的定理 1.4 用固定多项式密度尺度下的二分图否证了无密度下限的内部目标。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Do there exist absolute constants $c>0$ and $n_0$ such that every such $G$ with $n\\ge n_0$ has a subgraph $H_1\\subseteq G$ with $e(H_1)\\ge c\\delta^3n^2$? Require every two distinct edges of $H_1$ to lie together on a cycle of length at most $6$ contained in $H_1$. If the two edges share an endpoint, require them to lie together on a cycle of length exactly $4$ contained in $H_1$.",
+          "title": "Duke–Erdős–Rödl’s dense subgraph question with short cycles and adjacent edges on four-cycles",
+          "value": "This statement tests whether a uniform cubic density bound holds when all common cycles are inside the subgraph and adjacent pairs require a four-cycle."
+        },
+        "zh": {
+          "statement": "是否存在绝对常数 $c>0$ 和 $n_0$，使每个满足 $n\\ge n_0$ 的上述图 $G$ 都含有子图 $H_1\\subseteq G$，且 $e(H_1)\\ge c\\delta^3n^2$？要求 $H_1$ 的任意两条不同边同在一个完全包含于 $H_1$ 的、长度至多为 $6$ 的圈上。若两边有公共端点，还须同在一个完全包含于 $H_1$ 的、长度恰为 $4$ 的圈上。",
+          "title": "杜克、埃尔德什与勒德尔关于两边共短圈且相邻两边共四圈的稠密子图问题",
+          "value": "该命题把密度三次方的统一边数下界、子图内部的公共圈以及相邻两边共四圈写入同一目标。"
+        }
+      }
+    }
+  }
 }
